@@ -1,14 +1,13 @@
-import { Viewer } from 'resium'
+import { Globe, Viewer } from 'resium'
 import './App.css'
+import GlobeViewer from './globe-viewer/GlobeViewer'
 
 function App() {
   
 
   return (
     <>
-      <Viewer 
-        full
-      />
+      <GlobeViewer />
     </>
   )
 }
