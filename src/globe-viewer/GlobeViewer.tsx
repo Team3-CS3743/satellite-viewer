@@ -2,15 +2,16 @@ import { SingleTileImageryProvider } from "cesium";
 import { useMemo } from "react";
 import { Viewer, ImageryLayer } from "resium";
 import GlobeLighting from "./GlobeLighting";
+import CountryBoundries from "./CountryBoundries";
 
 function GlobeViewer() {
 
     const dayImageryProvider = useMemo(
-        () => SingleTileImageryProvider.fromUrl("public/textures/8k_earth_daymap.jpg"), 
+        () => SingleTileImageryProvider.fromUrl("/textures/8k_earth_daymap.jpg"), 
         []
     );
     const nightImageryProvider = useMemo(
-        () => SingleTileImageryProvider.fromUrl("public/textures/8k_earth_nightmap.jpg"),
+        () => SingleTileImageryProvider.fromUrl("/textures/8k_earth_nightmap.jpg"),
         []
     );
 
@@ -33,6 +34,7 @@ function GlobeViewer() {
                 nightAlpha={1.0}
             />
             <GlobeLighting />
+            <CountryBoundries />
         </Viewer>
     </> );
 }
