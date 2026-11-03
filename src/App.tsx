@@ -1,4 +1,4 @@
-import { Globe, Viewer } from 'resium'
+
 import './App.css'
 import GlobeViewer from './globe-viewer/GlobeViewer'
 

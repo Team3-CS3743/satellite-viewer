@@ -23,6 +23,7 @@ function GlobeViewer() {
             timeline={false}
             geocoder={false} 
             baseLayer={false}
+            baseLayerPicker={false}
             
         >
             <ImageryLayer imageryProvider={dayImageryProvider} 
