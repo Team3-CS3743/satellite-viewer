@@ -1,6 +1,6 @@
 import { SingleTileImageryProvider } from "cesium";
 import { useMemo } from "react";
-import { Viewer, ImageryLayer, Clock } from "resium";
+import { Viewer, ImageryLayer,} from "resium";
 import GlobeLighting from "./GlobeLighting";
 import CountryBoundries from "./CountryBoundries";
 import ClockSync from "./ClockSync";

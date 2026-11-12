@@ -3,11 +3,11 @@ import { useSimulation } from "../simulation/useSimulation";
 import type { SimulationSpeed } from "../simulation/SimulationContext";
 import { SIM_END, SIM_START } from "../simulation/bounds";
 
-const SPEEDS: SimulationSpeed[] = [-10000, -1000, -100, -10, -1, 1, 10, 100, 1000, 10000];
+//const SPEEDS: SimulationSpeed[] = [-10000, -1000, -100, -10, -1, 1, 10, 100, 1000, 10000];
 
 
 function Timeline() {
-    const { isPlaying, speed, currentTime, play, pause, setSpeed, seekTo } = useSimulation();
+    const { isPlaying, speed, currentTime, play, pause, seekTo } = useSimulation();
     const iso = currentTime.toISOString();
     const dateValue = iso.slice(0, 10);
     const timeValue = iso.slice(11, 19);
