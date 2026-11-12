@@ -1,6 +1,6 @@
 import styles from "./Timeline.module.css";
 import { useSimulation } from "../simulation/useSimulation";
-import type { SimulationSpeed } from "../simulation/SimulationContext";
+//import type { SimulationSpeed } from "../simulation/SimulationContext";
 import { SIM_END, SIM_START } from "../simulation/bounds";
 
 //const SPEEDS: SimulationSpeed[] = [-10000, -1000, -100, -10, -1, 1, 10, 100, 1000, 10000];
