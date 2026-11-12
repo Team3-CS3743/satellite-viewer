@@ -1,0 +1,28 @@
+.timeline {
+    /* position */
+    left: 16px;
+    right: 16px;
+    bottom: 8px;
+}
+
+.date-picker {
+
+}
+
+.time-picker {
+
+}
+
+.slider {
+    position: relative;
+    flex: 1;
+    min-width: 0;
+}
+
+.slider input[type="range"] {
+    width: 100%;
+}
+
+.simulation-speed {
+
+}

@@ -1,8 +1,9 @@
 import { SingleTileImageryProvider } from "cesium";
 import { useMemo } from "react";
-import { Viewer, ImageryLayer } from "resium";
+import { Viewer, ImageryLayer, Clock } from "resium";
 import GlobeLighting from "./GlobeLighting";
 import CountryBoundries from "./CountryBoundries";
+import ClockSync from "./ClockSync";
 
 function GlobeViewer() {
 
@@ -19,11 +20,13 @@ function GlobeViewer() {
     return ( <>
         <Viewer 
             full
-            //animation={false}
+            animation={false}
+            navigationHelpButton={false}
             timeline={false}
             geocoder={false} 
             baseLayer={false}
             baseLayerPicker={false}
+            fullscreenButton={false}
             
         >
             <ImageryLayer imageryProvider={dayImageryProvider} 
@@ -36,6 +39,7 @@ function GlobeViewer() {
             />
             <GlobeLighting />
             <CountryBoundries />
+            <ClockSync />
         </Viewer>
     </> );
 }
