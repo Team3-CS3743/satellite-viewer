@@ -84,5 +84,5 @@ select option {
 
 .cesium-infoBox-title {
   background: rgba(56, 211, 232, 0.12);
-  color: var(text-bright);
+  color: var(--text-bright);
 }
