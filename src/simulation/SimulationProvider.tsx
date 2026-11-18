@@ -8,7 +8,7 @@ interface Props {
 
 function SimulationProvider({children}: Props) {
     const [isPlaying, setIsPlaying] = useState(false);
-    const [speed, setSpeed] = useState<SimulationSpeed>(1);
+    const [speed, setSpeed] = useState<SimulationSpeed>(100);
     const [currentTime, setCurrentTime] = useState<Date>(SIM_START);
 
     const [seekRequest, setSeekRequest] = useState<Date | null>(null);
