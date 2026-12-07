@@ -6,12 +6,13 @@ import { CallbackPositionProperty, Cartesian2, Cartesian3, Color, JulianDate } f
 
 interface Props {
     name: string;
+    noradId: number;
     line1: string;
     line2: string;
 }
 
 
-function Satellite({name, line1, line2}: Props){
+function Satellite({name, noradId, line1, line2}: Props){
 
     const satrec = useMemo(() => parseTLE(line1, line2), [line1, line2]);
 
@@ -29,14 +30,14 @@ function Satellite({name, line1, line2}: Props){
     if (!position) return null;
 
     return (
-        <Entity name={name} position={position}>
-            <PointGraphics pixelSize={8} color={Color.fromCssColorString("#f2b84b")}/>
-            <LabelGraphics 
+        <Entity id={String(noradId)} name={name} position={position}>
+            <PointGraphics pixelSize={5} color={Color.fromCssColorString("#f2b84b")}/>
+            {/**<LabelGraphics 
                 text={name}
                 font="12px monospace"
                 pixelOffset={new Cartesian2(0, -16)}
                 fillColor={Color.WHITE}
-            />
+            />**/}
 
         </Entity>
     );

@@ -1,13 +1,15 @@
 import styles from "./Timeline.module.css";
-import { useSimulation } from "../simulation/useSimulation";
-//import type { SimulationSpeed } from "../simulation/SimulationContext";
-import { SIM_END, SIM_START } from "../simulation/bounds";
+import { useSimulation } from "../../simulation/useSimulation";
+import type { SimulationSpeed } from "../../simulation/SimulationContext";
+import { SIM_END, SIM_START } from "../../simulation/bounds";
 
-//const SPEEDS: SimulationSpeed[] = [-10000, -1000, -100, -10, -1, 1, 10, 100, 1000, 10000];
+const SPEEDS: SimulationSpeed[] = [ -1000, -100, -10, -1, 1, 10, 100, 1000 ];
+const REVERSE = SPEEDS.filter((s) => s < 0); 
+const FORWARD = SPEEDS.filter((s) => s > 0);
 
 
 function Timeline() {
-    const { isPlaying, speed, currentTime, play, pause, seekTo } = useSimulation();
+    const { isPlaying, speed, setSpeed, currentTime, play, pause, seekTo } = useSimulation();
     const iso = currentTime.toISOString();
     const dateValue = iso.slice(0, 10);
     const timeValue = iso.slice(11, 19);
@@ -51,10 +53,34 @@ function Timeline() {
                 <div>
                     {speed}
                 </div>
+                <div className="row">
+                    {REVERSE.map((s) => (
+                    <button
+                        key={s}
+                        className=""
+                        aria-pressed={speed === s}
+                        onClick={() => setSpeed(s)}
+                        title={`${s}x`}
+                    >
+                        {`${s}x`}
+                    </button>))}
+                </div>
+                
                 <button onClick={isPlaying ? pause : play}>
                     {isPlaying ? "❚❚" : "▶"}
                 </button>
-                <div></div>
+                <div className="row">
+                    {FORWARD.map((s) => (
+                    <button
+                        key={s}
+                        className=""
+                        aria-pressed={speed === s}
+                        onClick={() => setSpeed(s)}
+                        title={`${s}x`}
+                    >
+                        {`${s}x`}
+                    </button>))}
+                </div>
 
             </div>
             
