@@ -5,7 +5,9 @@ import GlobeLighting from "./GlobeLighting";
 import CountryBoundries from "./CountryBoundries";
 import ClockSync from "./ClockSync";
 //import Satellite from "../satellites/Satellite";
-import Satellites from "../satellites/Satellites";
+//import Satellites from "../satellites/Satellites";
+import SatelliteField from "../satellites/SatelliteField";
+import PickSync from "./PickSync";
 
 function GlobeViewer() {
 
@@ -42,7 +44,8 @@ function GlobeViewer() {
             <GlobeLighting />
             <CountryBoundries />
             <ClockSync />
-            <Satellites />
+            <PickSync />
+            <SatelliteField />
             
 
 

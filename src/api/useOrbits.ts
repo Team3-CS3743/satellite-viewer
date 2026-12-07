@@ -38,7 +38,10 @@ export function useOrbits(at: Date, limit?: number): OrbitsState {
         if (limit) params.set("limit", String(limit));
 
         apiGet<OrbitsResponse>(`/api/orbits?${params}`, controller.signal)
-            .then((body) => setState({rows: body.data, status: "ready"}))
+            .then((body) => setState({
+                rows: body.data.map((r)=>({...r, norad_id: Number(r.norad_id)})), 
+                status: "ready"
+            }))
             .catch((err: Error) => {
                 if (err.name === "AbortError") return;
                 setState({rows: [], status: "error", error: err.message})
