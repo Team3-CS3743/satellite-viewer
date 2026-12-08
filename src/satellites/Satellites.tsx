@@ -9,7 +9,7 @@ function Satellites() {
     const DAY_MS = 86_400_000;
     const fetchAt = new Date(SIM_START.getTime() + DAY_MS);
 
-    const {rows, status, error} = useOrbits(fetchAt, 20000);
+    const {rows} = useOrbits(fetchAt, 20000);
 
     return (
         <>

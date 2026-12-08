@@ -1,7 +1,7 @@
 import { useMemo } from "react";
-import { Entity, LabelGraphics, PointGraphics } from "resium";
+import { Entity, PointGraphics } from "resium";
 import { parseTLE, propagateToEcef } from "../propagate";
-import { CallbackPositionProperty, Cartesian2, Cartesian3, Color, JulianDate } from "cesium";
+import { CallbackPositionProperty, Cartesian3, Color, JulianDate } from "cesium";
 
 
 interface Props {

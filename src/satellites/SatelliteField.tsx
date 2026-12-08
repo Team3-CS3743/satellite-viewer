@@ -1,5 +1,4 @@
 import { useCesium } from "resium";
-import { SIM_START } from "../simulation/bounds";
 import { Cartesian3, Color, JulianDate, PointPrimitiveCollection } from "cesium";
 import { useEffect, useMemo, useRef } from "react";
 import { useOrbits } from "../api/useOrbits";

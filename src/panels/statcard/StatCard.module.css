@@ -1,0 +1,25 @@
+.card {
+    top: 64px;
+    right: 16px;
+    width: 300px;
+}
+
+.header {
+    justify-content: space-between;
+}
+
+.facts {
+    display: grid;
+    grid-template-columns: max-content;
+    grid-gap: 4px 16px;
+    margin: 0;
+}
+
+.facts dt { 
+    font-weight: bold;
+    color: var(--text-dim);
+}
+.facts dd {
+    grid-column-start: 2;
+    margin: 0;
+}
